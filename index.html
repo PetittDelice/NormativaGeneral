@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Normativa General</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #3e2723 0%, #2c1810 50%, #3e2723 100%);
+            color: #fdf6e3;
+            min-height: 100vh;
+            padding: 0;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #4e342e 0%, #3e2723 50%, #2c1810 100%);
+            padding: 3rem 2rem 2rem;
+            text-align: center;
+            border-bottom: 3px solid #d4a574;
+        }
+
+        .hero-title {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .book-icon {
+            font-size: 3rem;
+            filter: drop-shadow(0 0 10px rgba(212, 165, 116, 0.5));
+        }
+
+        .hero-title h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            background: linear-gradient(to right, #d4a574, #c19a6b, #8b6f47);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: #d4a574;
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .hero-description {
+            font-size: 1rem;
+            color: #e8d5b7;
+            margin-bottom: 2rem;
+        }
+
+        .warning-box {
+            max-width: 900px;
+            margin: 0 auto 2rem;
+            background: linear-gradient(135deg, #6d4c41 0%, #5d4037 100%);
+            border: 2px solid #d4a574;
+            border-radius: 0.75rem;
+            padding: 1.5rem 2rem;
+            box-shadow: 0 10px 30px rgba(212, 165, 116, 0.4);
+        }
+
+        .warning-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .warning-icon {
+            font-size: 1.5rem;
+        }
+
+        .warning-title {
+            font-size: 1.125rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .warning-content {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #f5e6d3;
+        }
+
+        .warning-content strong {
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .search-section {
+            max-width: 1200px;
+            margin: -1rem auto 0;
+            padding: 0 2rem 2rem;
+            position: relative;
+        }
+
+        .search-container {
+            position: relative;
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #d4a574;
+            width: 18px;
+            height: 18px;
+        }
+
+        .search-container:focus-within .search-icon {
+            color: #c19a6b;
+        }
+
+        .search-input {
+            width: 100%;
+            background: #3e2723;
+            border: 1px solid #6d4c41;
+            border-radius: 9999px;
+            padding: 0.9rem 1rem 0.9rem 3rem;
+            color: #fdf6e3;
+            font-size: 1rem;
+            outline: none;
+            transition: all 0.3s ease;
+            box-shadow: inset 0 1px 2px rgba(0,0,0,0.3);
+        }
+
+        .search-input:focus {
+            border-color: #d4a574;
+            box-shadow: 0 0 0 3px rgba(212, 165, 116, 0.3);
+        }
+
+        .search-input::placeholder {
+            color: #a67c52;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 1rem 2rem;
+        }
+
+        .final-reminder {
+            background: linear-gradient(135deg, #4e342e 0%, #3e2723 100%);
+            border: 2px solid #d4a574;
+            border-radius: 0.75rem;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 3rem;
+            box-shadow: 0 10px 30px rgba(212, 165, 116, 0.3);
+        }
+
+        .final-reminder-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .final-reminder-icon {
+            font-size: 1.5rem;
+        }
+
+        .final-reminder h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #d4a574;
+        }
+
+        .final-reminder-text {
+            color: #e8d5b7;
+            font-size: 1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .final-reminder-warning {
+            color: #ff9d76;
+            font-weight: 600;
+            font-size: 1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .final-reminder-date {
+            color: #bcaaa4;
+            font-size: 0.875rem;
+            margin-top: 0.5rem;
+        }
+
+        .sections {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .section {
+            background: linear-gradient(135deg, #3e2723 0%, #2c1810 100%);
+            border: 1px solid #6d4c41;
+            border-radius: 0.5rem;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .section:hover {
+            border-color: #d4a574;
+            box-shadow: 0 5px 20px rgba(212, 165, 116, 0.2);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.25rem;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .section-header:hover {
+            background: rgba(212, 165, 116, 0.1);
+        }
+
+        .section-header-left {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .section-icon {
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .bg-blue { background: linear-gradient(135deg, #5c6bc0, #3949ab); }
+        .bg-green { background: linear-gradient(135deg, #66bb6a, #43a047); }
+        .bg-red { background: linear-gradient(135deg, #ef5350, #e53935); }
+        .bg-purple { background: linear-gradient(135deg, #9c6644, #7d5260); }
+        .bg-orange { background: linear-gradient(135deg, #ff9800, #f57c00); }
+        .bg-amber { background: linear-gradient(135deg, #d4a574, #c19a6b); }
+
+        .section-title {
+            color: #fdf6e3;
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+
+        .section-count {
+            background: #6d4c41;
+            color: #e8d5b7;
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            font-size: 0.875rem;
+        }
+
+        .chevron {
+            color: #d4a574;
+            transition: transform 0.3s;
+        }
+
+        .section.expanded .chevron {
+            transform: rotate(180deg);
+        }
+
+        .section-content {
+            display: none;
+            border-top: 1px solid #6d4c41;
+        }
+
+        .section.expanded .section-content {
+            display: block;
+        }
+
+        .items {
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .item {
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(109, 76, 65, 0.3);
+        }
+
+        .item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .item-title {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: #d4a574;
+            margin-bottom: 0.75rem;
+        }
+
+        .info-block {
+            background: linear-gradient(135deg, rgba(109, 76, 65, 0.3) 0%, rgba(93, 64, 55, 0.3) 100%);
+            border-left: 3px solid #d4a574;
+            border-radius: 0.5rem;
+            padding: 1rem 1.25rem;
+            margin-top: 0.5rem;
+        }
+
+        .info-block-content {
+            color: #f5e6d3;
+            line-height: 1.6;
+            font-size: 0.95rem;
+            white-space: pre-line;
+        }
+
+        .info-block-content strong {
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 3rem;
+        }
+
+        .no-results-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            opacity: 0.5;
+        }
+
+        .no-results-text {
+            color: #a67c52;
+            font-size: 1.125rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero-section">
+        <div class="hero-title">
+            <span class="book-icon">📋</span>
+            <h1>Normativa General</h1>
+        </div>
+        <p class="hero-subtitle">Reglas del Servidor</p>
+        <p class="hero-description">Normas fundamentales para el roleplay en la ciudad</p>
+        
+        <div class="warning-box">
+            <div class="warning-header">
+                <span class="warning-icon">⚠️</span>
+                <h3 class="warning-title">Importante</h3>
+            </div>
+            <p class="warning-content">
+                <strong>Todas estas normas deben ser cumplidas obligatoriamente.</strong> El desconocimiento de las mismas no exime de su cumplimiento. Se recomienda leer con atención cada sección para garantizar una experiencia de roleplay óptima para todos.
+            </p>
+        </div>
+    </div>
+
+    <div class="search-section">
+        <div class="search-container">
+            <svg class="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+            </svg>
+            <input 
+                type="text" 
+                id="searchInput" 
+                class="search-input" 
+                placeholder="Buscar en la normativa..."
+            >
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="sections" id="sectionsContainer"></div>
+    </div>
+
+    <div style="text-align: center; padding: 2rem 1rem 3rem; max-width: 1200px; margin: 0 auto;">
+        <p style="color: #d4a574; font-size: 0.95rem; margin-bottom: 0.5rem;">💡 Usa la barra de búsqueda para encontrar normativa específica</p>
+        <p style="color: #e8d5b7; font-size: 0.9rem;">Haz clic en cada sección para ver los detalles completos</p>
+    </div>
+
+    <script>
+        const sections = [
+            {
+                id: 'conceptos',
+                title: 'Conceptos Básicos',
+                icon: '📚',
+                color: 'bg-blue',
+                items: [
+                    {
+                        title: 'In Character (IC)',
+                        concept: 'Todo lo que le pasa a nuestro personaje dentro del juego o en el entorno de la ciudad.'
+                    },
+                    {
+                        title: 'Out of Character (OOC)',
+                        concept: 'Todas las acciones que ocurren, se hablan o se realizan de forma ajena a nuestro personaje, fuera del juego.'
+                    },
+                    {
+                        title: 'Interpretación de Personaje (IDP)',
+                        concept: 'Cada personaje debe tener una interpretación lógica siempre actuando acorde a su historia como si se tratase de la vida real. Cualquier acción sin sentido por parte del personaje será sancionada por falta de IDP.'
+                    },
+                    {
+                        title: 'Uso de /me y /do',
+                        concept: `Se deberá usar el comando /me cuando se realizan acciones que no tienen animación.
+<strong>Ejemplo:</strong> /me Coge una escoba
+
+Se deberá usar el comando /do para demostrar expresiones de nuestro personaje, características del entorno o para pedir permiso para roles delicados.
+<strong>Ejemplo:</strong> /do Se le vería asustado
+
+❌ No se podrá usar el /me ni el /do para modificar el entorno a nuestro favor o realizar acciones fuera de la mecánica del juego para beneficiarnos de manera IC.`
+                    },
+                    {
+                        title: 'Meta Gaming (MG)',
+                        concept: 'Usar información obtenida de forma OOC dentro del juego se considera MetaGaming. También es sancionado reconocer a alguien enmascarado por su voz.'
+                    },
+                    {
+                        title: 'Rol de Entorno (RDE)',
+                        concept: `Las calles y otros entornos de la ciudad tienen ciudadanos (a parte de los NPC) los cuales pueden ver lo que haces y entre otras cosas, llamar a los servicios de emergencia.
+
+<strong>Ejemplo:</strong> La comisaría no es zona segura total pero tiene un fuerte RDE, ya que por rol de entorno está lleno de policías.`
+                    },
+                    {
+                        title: 'Power Gaming (PG)',
+                        concept: `Se considerará Power Gaming aquellas acciones que a pesar de que el juego nos permite realizarlas en la vida real son imposibles, irreales o sin lógica alguna.
+
+🚫 ACCIONES CONSIDERADAS POWER GAMING:
+❌ Correr con un cuerpo en brazos
+❌ No interpretar heridas e iniciar o volver a un rol agresivo sin que pase 10 minutos como mínimo
+❌ Disparar como conductor desde un vehículo (se puede disparar estando estático)
+❌ Comunicarse por radio sin hacer ninguna animación demostrándolo o sin que se te escuche`
+                    },
+                    {
+                        title: 'Uso de /entorno',
+                        concept: `Llamada a la policía. Se utiliza antes o durante un acto ilícito, nunca al terminarlo.
+
+📋 INFORMACIÓN REQUERIDA:
+• Lo que está ocurriendo en ese momento
+• Cantidad de personas implicadas
+• Descripción de los sujetos y vehículos
+• Explicado en 3ra persona de forma clara y concisa
+
+<strong>Ejemplo:</strong> /entorno Estoy viendo a 3 personas vestidas con prendas de color negro y blanco enmascaradas secuestrando a un pobre hombre utilizando armas de fuego. Huyen en un sedan de color rojo
+
+⚠️ Prohibido usar los comandos de los servicios para realizar llamadas falsas.`
+                    },
+                    {
+                        title: 'Uso de /dados',
+                        concept: `/dados: Se dará un número aleatorio entre el 1 y el 6. Podrá ser utilizado en cuanto azar entre dos jugadores para decidir quién tiene la razón en un rol o quien realiza una acción sobre su contrincante dependiendo del número que saquen ambos implicados.
+
+<strong>Ejemplo:</strong>
+/do Se vería a ambas personas realizar un pulso
+/do ¿Quién ganaría el pulso?
+/dados (quien saque el número más alto será quien gane)`
+                    }
+                ]
+            },
+            {
+                id: 'sanciones',
+                title: 'Tipos de Infracciones',
+                icon: '⚖️',
+                color: 'bg-red',
+                items: [
+                    {
+                        title: 'Faltas de Respeto OOC',
+                        concept: 'Bajo ningún concepto se puede faltar al respeto a otro usuario. Esas actitudes no son permitidas en el servidor y pueden llegar a ser sancionadas con un ban permanente.'
+                    },
+                    {
+                        title: 'Death Match (DM)',
+                        concept: 'Es sancionado matar a alguien sin rol previo o sin motivos suficientes de peso.'
+                    },
+                    {
+                        title: 'Vehicle Death Match (VDM)',
+                        concept: `No está permitido utilizar un vehículo como arma.
+
+❌ No se considerará VDM:
+• Ser atropellado accidentalmente por pasar en medio de una calzada
+• Ser golpeado por un vehículo que intente huir de ti con el motivo de ponerse delante del mismo para que no se mueva`
+                    },
+                    {
+                        title: 'Revenge Kill (RK)',
+                        concept: 'Cuando se hace caso omiso al rol de pérdida de memoria (PK) y va al lugar donde ha muerto para vengarse de la persona que le mató.'
+                    },
+                    {
+                        title: 'Bunny Jump (BJ)',
+                        concept: 'Será sancionado usar el salto con la finalidad de avanzar con más velocidad o ahorrar stamina.'
+                    },
+                    {
+                        title: 'Bug Abuse (BA)',
+                        concept: 'El uso intencionado de cualquier bug o error de programación para beneficio propio dentro del servidor será sancionado.'
+                    },
+                    {
+                        title: 'Fair Play (FP)',
+                        concept: `Se sanciona por FP el abuso de vacíos legales de normativa, abusar de bugs/exploits u otro tipo de trampas sobre otros jugadores. A su vez, se debe asumir la derrota con dignidad y disfrutar la victoria siempre con respeto.
+
+ℹ️ Las diferencias de poder entre las diferentes facciones acorde a su interpretación no se considerará "falta de Fair Play", siempre y cuando no se incumpla ninguna de las normas del servidor.`
+                    }
+                ]
+            },
+            {
+                id: 'muerte',
+                title: 'Sistema de Muerte',
+                icon: '💀',
+                color: 'bg-purple',
+                items: [
+                    {
+                        title: 'Player Kill (PK)',
+                        concept: `Se considera PK cuando tu personaje pasa el estado de desangrado y es reanimado. Conlleva la pérdida de memoria de lo sucedido en el rol anterior.
+
+✅ En caso de ser reanimado antes de reaparecer automáticamente en el hospital, podrás recordar lo sucedido pero NO los implicados ni su descripción.`
+                    },
+                    {
+                        title: 'Player Kill Total (PKT)',
+                        concept: `Cuando se abandona cualquier tipo de organización ilegal o cuerpo policial se deberá rolear que no recuerdas ningún tipo de información de dicha facción.
+
+✅ Sí se podrá recordar haber pertenecido a la misma
+❌ NO se podrá recordar a personas, o información relacionada con la facción, ya sea sobre la misma o sobre otras investigadas`
+                    },
+                    {
+                        title: 'Character Kill (CK)',
+                        concept: `Muerte total de tu personaje, pierdes todas las posesiones y bienes IC, al igual que no recuerdas absolutamente nada de tu personaje anterior.
+
+📋 Para solicitar un CK se deberá abrir ticket.`
+                    },
+                    {
+                        title: 'CK al Límite',
+                        concept: `Las organizaciones criminales o los cuerpos policiales podrán decidir el no valorar su vida en los roles que efectúen.
+
+⚠️ En caso de ser abatidos luego de no valorar su vida podrían recibir CK al límite
+✅ Si no termina siendo abatido aún no habiendo valorado vida no habría sanción administrativa ni CK`
+                    }
+                ]
+            },
+            {
+                id: 'normas-generales',
+                title: 'Normas Generales',
+                icon: '📜',
+                color: 'bg-green',
+                items: [
+                    {
+                        title: 'Valorar tu Vida',
+                        concept: 'En todo momento deberás valorar tu vida y la de tus compañeros.'
+                    },
+                    {
+                        title: 'Evadir Rol',
+                        concept: `Está prohibido evadir un rol ya sea entrando en una vivienda o desconectándose del servidor.
+
+✅ En caso de ser una emergencia se debe avisar previamente por el chat de cercanía o /msg
+✅ Si se ha sufrido una caída de conexión se deberá entrar de nuevo al juego y continuar el rol
+
+📋 En el peor de los casos deberás abrir un ticket de soporte explicando el problema.`
+                    },
+                    {
+                        title: 'Salir de Rol',
+                        concept: `No se podrá salir del mismo y hablar temas fuera de rol a no ser que un administrador lo permita. Tampoco, de ninguna manera se puede cortar el rol reportando en mitad de uno, se deberá esperar hasta que finalice.
+
+✅ Si has de ir AFK o reiniciar el juego, aplica dicho acto a lógica de rol, apartándose de la escena con un motivo lógico como "voy al baño; me están llamando por teléfono; etc…) o poniendo un mensaje vía OOC, para evitar al máximo posible cortes de interpretación.`
+                    },
+                    {
+                        title: 'Intervención en Rol Ajeno',
+                        concept: 'En la ciudad no roleamos solos, con lo cual, no está permitida la intromisión de terceros en roles ajenos. Cualquier acto que no tenga beneficio personal o de grupo notorio, justificado para haber intervenido, podrá interpretarse como intervención en rol ajeno.'
+                    },
+                    {
+                        title: 'Forzar Rol',
+                        concept: 'No se permite forzar el rol con otros usuarios para iniciar roles agresivos u otros.'
+                    },
+                    {
+                        title: 'DNI',
+                        concept: `❌ Nunca se podrá rolear que no se lleva la documentación encima
+❌ Está prohibido tener nombres irreales o trolls`
+                    },
+                    {
+                        title: 'Reconocimiento de Personas',
+                        concept: `❌ Nunca se podrá reconocer a alguien por su voz si se encuentra enmascarado
+❌ No se podrá reconocer a alguien por su voz si está desenmascarado y ha cambiado de aspecto físico notablemente
+
+✅ Si mantiene la misma descripción física tras un rol reciente donde se le vió la cara, podrá ser sospechoso de ser la misma persona para todos y mantener el rol con esa persona con la actitud de sospecha investigativa.`
+                    },
+                    {
+                        title: 'Aceptar Dinero sin Justificación',
+                        concept: `❌ No se podrá aceptar ni regalar dinero sin justificación de rol ninguna
+❌ Si se acepta dinero de hacker se sancionará`
+                    },
+                    {
+                        title: 'Racismo, Machismo, Homofobia',
+                        concept: `❌ A nivel OOC no será tolerada ningún tipo de actuación o comentario relacionado con los mismos
+❌ Tampoco se permiten roles de este estilo de manera IC
+
+⚠️ Realizar estos roles será duramente sancionado, llegando si es necesario al ban permanente del servidor.`
+                    }
+                ]
+            },
+            {
+                id: 'zonas-seguras',
+                title: 'Zonas Seguras',
+                icon: '🛡️',
+                color: 'bg-amber',
+                items: [
+                    {
+                        title: 'Definición',
+                        concept: `Es una zona en la que está prohibido comenzar un rol agresivo ni realizar actos delictivos a no ser que se tenga un rol previo.
+
+✅ Siempre que haya razones IC con motivo que justifiquen el realizar un rol agresivo determinado dentro de una zona segura, podrá ser iniciado
+⚠️ Si se porta una máscara en zona segura se debe enviar /entorno`
+                    },
+                    {
+                        title: 'Zonas Seguras Totales',
+                        concept: `📍 Hospital
+📍 Garajes
+📍 Gimnasio
+📍 Concesionarios
+📍 Sedes de trabajo/actividades`
+                    },
+                    {
+                        title: 'Zonas Seguras por Uso',
+                        concept: `Si se está haciendo uso del menú de está zona, no se podrá realizar ningún tipo de rol agresivo bajo ninguna circunstancia:
+
+📍 Bancos (cuando no haya un atraco en curso)
+📍 Locales de ocio/repostería
+📍 Durante el uso de menús de compras y utilidades
+📍 Garajes
+
+⚠️ Tras salir de la zona por uso de estos lugares no se te podrá estar esperando para un rol agresivo sin rol previo.`
+                    }
+                ]
+            }
+        ];
+
+        function renderSections(filteredSections) {
+            const container = document.getElementById('sectionsContainer');
+            
+            if (filteredSections.length === 0) {
+                container.innerHTML = `
+                    <div class="no-results">
+                        <div class="no-results-icon">🚫</div>
+                        <p class="no-results-text">No se encontraron resultados</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = filteredSections.map(section => `
+                <div class="section" data-section-id="${section.id}">
+                    <div class="section-header" onclick="toggleSection('${section.id}')">
+                        <div class="section-header-left">
+                            <div class="section-icon ${section.color}">
+                                <span style="font-size: 1.5rem">${section.icon}</span>
+                            </div>
+                            <h2 class="section-title">${section.title}</h2>
+                            <span class="section-count">${section.items.length}</span>
+                        </div>
+                        <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="section-content">
+                        <div class="items">
+                            ${section.items.map(item => `
+                                <div class="item">
+                                    <h3 class="item-title">${item.title}</h3>
+                                    ${item.concept ? `
+                                        <div class="info-block">
+                                            <p class="info-block-content">${item.concept}</p>
+                                        </div>
+                                    ` : ''}
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleSection(sectionId) {
+            const section = document.querySelector(`[data-section-id="${sectionId}"]`);
+            section.classList.toggle('expanded');
+        }
+
+        function filterSections(searchTerm) {
+            const term = searchTerm.toLowerCase();
+            
+            if (!term) {
+                renderSections(sections);
+                return;
+            }
+
+            const filtered = sections.map(section => ({
+                ...section,
+                items: section.items.filter(item =>
+                    item.title.toLowerCase().includes(term) ||
+                    (item.concept && item.concept.toLowerCase().includes(term))
+                )
+            })).filter(section => section.items.length > 0);
+
+            renderSections(filtered);
+        }
+
+        // Event listeners
+        document.getElementById('searchInput').addEventListener('input', (e) => {
+            filterSections(e.target.value);
+        });
+
+        // Initial render
+        renderSections(sections);
+    </script>
+</body>
+</html>
